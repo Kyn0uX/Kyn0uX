@@ -32,8 +32,41 @@
 ### `// stack.log /`
 
 `JavaScript` · `Nuxt` · `Laravel` · `Tailwind CSS` · `Node.js` · `React` · `PostgreSQL`
+## Toolkit
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cjava%2Chtml%2Ccss%2Cphp%2Cpy%2Ccpp%2Ccs%2Cnuxt%2Cvue%2Creact%2Claravel%2Cbootstrap%2Ctailwind%2Cmysql%2Cpostgres%2Cgit%2Cgithub%2Cvscode%2Cnodejs%2Cfigma%2Cps%2Cpr%2Cae%2Clr&theme=dark&perline=13" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cjava%2Chtml%2Ccss%2Cphp%2Cpy%2Ccpp%2Ccs%2Cnuxt%2Cvue%2Creact%2Claravel%2Cbootstrap%2Ctailwind%2Cmysql%2Cpostgres%2Cgit%2Cgithub%2Cvscode%2Cnodejs%2Cfigma%2Cps%2Cpr%2Cae%2Clr&theme=light&perline=13" />
+  <img alt="JavaScript, TypeScript, Java, HTML, CSS, PHP, Python, C++, C#, Nuxt, Vue, React, Laravel, Bootstrap, Tailwind CSS, MySQL, PostgreSQL, Git, GitHub, VS Code, Node.js, Figma, Photoshop, Premiere Pro, After Effects, Lightroom" src="https://skillicons.dev/icons?i=js,ts,java,html,css,php,py,cpp,cs,nuxt,vue,react,laravel,bootstrap,tailwind,mysql,postgres,git,github,vscode,nodejs,figma,ps,pr,ae,lr&theme=dark&perline=13" />
+</picture>
 
 <br />
+
+<img src="https://img.shields.io/badge/Assembly-64748b?style=flat-square" alt="Assembly" />
+<img src="https://img.shields.io/badge/Quality%20Assurance-10b981?style=flat-square" alt="Quality Assurance" />
+<img src="https://img.shields.io/badge/Debugging-10b981?style=flat-square" alt="Debugging" />
+<img src="https://img.shields.io/badge/Web%20Security-10b981?style=flat-square" alt="Web Security" />
+<img src="https://img.shields.io/badge/Web%20Vulnerability%20Assessment-10b981?style=flat-square" alt="Web Vulnerability Assessment" />
+
+</div>
+
+
+<br />
+
+<hr/>
+<h3 align="center">BADGE</h3>
+<a href="https://www.credly.com/badges/e4717f38-f8ca-4495-bba8-5269bfa498d1" target="_blank">
+  <img src="https://images.credly.com/size/110x110/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="110" alt="Introduction to Cybersecurity Badge">
+</a>
+<a href="https://www.credly.com/badges/76e380e0-7f61-4dd3-a709-c4e8b01300d6" target="_blank">
+  <img src="https://images.credly.com/size/110x110/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/EndpointSecurity.png" width="110" alt="Endpoint Security Badge">
+</a>
+<a href="https://www.credly.com/badges/4df1bb67-aff0-47c7-8d83-6544141bd3f9" target="_blank">
+  <img src="https://images.credly.com/size/110x110/images/b93bf373-3da6-4ada-9879-a0c39d6a11f8/image.png" width="110" alt="JavaScript Badge">
+
+<hr/>
 
 </div>
 
@@ -74,28 +107,6 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github/2-most-commit-language.svg" />
   <img alt="Kyle's most-committed languages" src="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="300" />
 </picture>
-
-</div>
-
-<br />
-
-## Toolkit
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cjava%2Chtml%2Ccss%2Cphp%2Cpy%2Ccpp%2Ccs%2Cnuxt%2Cvue%2Creact%2Claravel%2Cbootstrap%2Ctailwind%2Cmysql%2Cpostgres%2Cgit%2Cgithub%2Cvscode%2Cnodejs%2Cfigma%2Cps%2Cpr%2Cae%2Clr&theme=dark&perline=13" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cjava%2Chtml%2Ccss%2Cphp%2Cpy%2Ccpp%2Ccs%2Cnuxt%2Cvue%2Creact%2Claravel%2Cbootstrap%2Ctailwind%2Cmysql%2Cpostgres%2Cgit%2Cgithub%2Cvscode%2Cnodejs%2Cfigma%2Cps%2Cpr%2Cae%2Clr&theme=light&perline=13" />
-  <img alt="JavaScript, TypeScript, Java, HTML, CSS, PHP, Python, C++, C#, Nuxt, Vue, React, Laravel, Bootstrap, Tailwind CSS, MySQL, PostgreSQL, Git, GitHub, VS Code, Node.js, Figma, Photoshop, Premiere Pro, After Effects, Lightroom" src="https://skillicons.dev/icons?i=js,ts,java,html,css,php,py,cpp,cs,nuxt,vue,react,laravel,bootstrap,tailwind,mysql,postgres,git,github,vscode,nodejs,figma,ps,pr,ae,lr&theme=dark&perline=13" />
-</picture>
-
-<br />
-
-<img src="https://img.shields.io/badge/Assembly-64748b?style=flat-square" alt="Assembly" />
-<img src="https://img.shields.io/badge/Quality%20Assurance-10b981?style=flat-square" alt="Quality Assurance" />
-<img src="https://img.shields.io/badge/Debugging-10b981?style=flat-square" alt="Debugging" />
-<img src="https://img.shields.io/badge/Web%20Security-10b981?style=flat-square" alt="Web Security" />
-<img src="https://img.shields.io/badge/Web%20Vulnerability%20Assessment-10b981?style=flat-square" alt="Web Vulnerability Assessment" />
 
 </div>
 
