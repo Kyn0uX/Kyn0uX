@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:10b981,100:0d9488&section=header&text=&fontSize=0" alt="" width="100%" />
 
-# Hi 👋 I'm Kyle
+# Hello World !
 
 <a href="https://github.com/Kyn0uX">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Nuxt+%C2%B7+Laravel+%C2%B7+Node.js;Build%2C+test%2C+ship" alt="Full-Stack Developer · Nuxt · Laravel · Node.js · Build, test, ship" />
@@ -55,7 +55,21 @@
 
 <br />
 
-<hr/>
+</div>
+
+<br />
+
+## GitHub Stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Kyn0uX&background=0d1117&border=2d6a4f&border_radius=14&stroke=1e293b&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=34d399&sideLabels=e2e8f0&dates=8b949e&cache_seconds=86400" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Kyn0uX&background=ffffff&border=d1d5db&border_radius=14&stroke=e5e7eb&ring=059669&fire=059669&currStreakNum=111827&sideNums=111827&currStreakLabel=047857&sideLabels=374151&dates=6b7280&cache_seconds=86400" />
+  <img alt="Kyle's GitHub streak" src="https://streak-stats.demolab.com/?user=Kyn0uX&background=0d1117&border=2d6a4f&border_radius=14&stroke=1e293b&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=34d399&sideLabels=e2e8f0&dates=8b949e&cache_seconds=86400" width="520" />
+</picture>
+
+
 <h3 align="center">BADGE</h3>
 <a href="https://www.credly.com/badges/e4717f38-f8ca-4495-bba8-5269bfa498d1" target="_blank">
   <img src="https://images.credly.com/size/110x110/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="110" alt="Introduction to Cybersecurity Badge">
@@ -66,51 +80,8 @@
 <a href="https://www.credly.com/badges/4df1bb67-aff0-47c7-8d83-6544141bd3f9" target="_blank">
   <img src="https://images.credly.com/size/110x110/images/b93bf373-3da6-4ada-9879-a0c39d6a11f8/image.png" width="110" alt="JavaScript Badge">
 
-<hr/>
-
+<br />
 </div>
-
-<br />
-
-## GitHub Stats
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/0-profile-details.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github/0-profile-details.svg" />
-  <img alt="Kyle's profile details and contribution chart" src="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="600" />
-</picture>
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Kyn0uX&background=0d1117&border=2d6a4f&border_radius=14&stroke=1e293b&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=34d399&sideLabels=e2e8f0&dates=8b949e&cache_seconds=86400" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Kyn0uX&background=ffffff&border=d1d5db&border_radius=14&stroke=e5e7eb&ring=059669&fire=059669&currStreakNum=111827&sideNums=111827&currStreakLabel=047857&sideLabels=374151&dates=6b7280&cache_seconds=86400" />
-  <img alt="Kyle's GitHub streak" src="https://streak-stats.demolab.com/?user=Kyn0uX&background=0d1117&border=2d6a4f&border_radius=14&stroke=1e293b&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=34d399&sideLabels=e2e8f0&dates=8b949e&cache_seconds=86400" width="520" />
-</picture>
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/3-stats.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github/3-stats.svg" />
-  <img alt="Kyle's GitHub stats" src="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/3-stats.svg" width="300" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github/1-repos-per-language.svg" />
-  <img alt="Kyle's repos per language" src="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="300" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github/2-most-commit-language.svg" />
-  <img alt="Kyle's most-committed languages" src="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="300" />
-</picture>
-
-</div>
-
-<br />
 
 ## Contribution Snake
 
@@ -137,8 +108,6 @@
 <a href="mailto:kydev1323@gmail.com"><img src="https://img.shields.io/badge/Email-kydev1323%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br /><br />
-
-`$ echo "thanks for stopping by — let's build something."`
 
 <br />
 
