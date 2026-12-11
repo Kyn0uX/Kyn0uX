@@ -2,13 +2,18 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:10b981,100:0d9488&section=header&text=&fontSize=0" alt="" width="100%" />
 
-# Hello World !
+# Hello World ! I'm Kyle
 
 <a href="https://github.com/Kyn0uX">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Nuxt+%C2%B7+Laravel+%C2%B7+Node.js;Build%2C+test%2C+ship" alt="Full-Stack Developer · Nuxt · Laravel · Node.js · Build, test, ship" />
 </a>
 
-<br /><br />
+<br />
+<div align="center">
+
+<a href="https://github.com/Kyn0uX"><img src="https://img.shields.io/badge/GitHub-Kyn0uX-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/kylejoshuanoelalvaro/"><img src="https://img.shields.io/badge/LinkedIn-Kyle%20Alvaro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:kydev1323@gmail.com"><img src="https://img.shields.io/badge/Email-kydev1323%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a><br />
 
 <img src="https://img.shields.io/badge/status-open%20for%20work%20%26%20collabs-10b981?style=for-the-badge&labelColor=0d1117" alt="Status: open for work and collabs" />
 <img src="https://img.shields.io/badge/focus-full--stack%20web-64748b?style=for-the-badge&labelColor=0d1117" alt="Focus: full-stack web" />
@@ -96,17 +101,6 @@
 <sub>powered by <a href="https://github.com/Platane/snk">Platane/snk</a></sub>
 
 </div>
-
-<br />
-
-## Connect
-
-<div align="center">
-
-<a href="https://github.com/Kyn0uX"><img src="https://img.shields.io/badge/GitHub-Kyn0uX-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/kylejoshuanoelalvaro/"><img src="https://img.shields.io/badge/LinkedIn-Kyle%20Alvaro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:kydev1323@gmail.com"><img src="https://img.shields.io/badge/Email-kydev1323%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
 <br /><br />
 
 <br />
