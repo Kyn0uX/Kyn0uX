@@ -44,9 +44,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Kyn0uX&show_icons=true&hide_border=false&bg_color=0d1117&border_color=2d6a4f&border_radius=14&title_color=34d399&icon_color=34d399&text_color=e2e8f0&ring_color=10b981&card_width=520" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Kyn0uX&show_icons=true&hide_border=false&bg_color=ffffff&border_color=d1d5db&border_radius=14&title_color=047857&icon_color=059669&text_color=1f2937&ring_color=059669&card_width=520" />
-  <img alt="Kyle's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Kyn0uX&show_icons=true&hide_border=false&bg_color=0d1117&border_color=2d6a4f&border_radius=14&title_color=34d399&icon_color=34d399&text_color=e2e8f0&ring_color=10b981&card_width=520" width="520" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/0-profile-details.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github/0-profile-details.svg" />
+  <img alt="Kyle's profile details and contribution chart" src="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="600" />
 </picture>
 
 <br />
@@ -60,17 +60,19 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Kyn0uX&langs_count=6&layout=compact&bg_color=0d1117&border_color=2d6a4f&border_radius=14&title_color=34d399&text_color=e2e8f0&card_width=520" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Kyn0uX&langs_count=6&layout=compact&bg_color=ffffff&border_color=d1d5db&border_radius=14&title_color=047857&text_color=1f2937&card_width=520" />
-  <img alt="Kyle's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kyn0uX&langs_count=6&layout=compact&bg_color=0d1117&border_color=2d6a4f&border_radius=14&title_color=34d399&text_color=e2e8f0&card_width=520" width="520" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/3-stats.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github/3-stats.svg" />
+  <img alt="Kyle's GitHub stats" src="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/3-stats.svg" width="300" />
 </picture>
-
-<br />
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Kyn0uX&bg_color=0d1117&color=e2e8f0&line=34d399&point=10b981&area=true&area_color=34d399&hide_border=true&height=180" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Kyn0uX&bg_color=ffffff&color=1f2937&line=059669&point=047857&area=true&area_color=10b981&hide_border=true&height=180" />
-  <img alt="Kyle's contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Kyn0uX&bg_color=0d1117&color=e2e8f0&line=34d399&point=10b981&area=true&area_color=34d399&hide_border=true&height=180" width="720" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github/1-repos-per-language.svg" />
+  <img alt="Kyle's repos per language" src="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="300" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github/2-most-commit-language.svg" />
+  <img alt="Kyle's most-committed languages" src="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="300" />
 </picture>
 
 </div>
@@ -94,6 +96,22 @@
 <img src="https://img.shields.io/badge/Debugging-10b981?style=flat-square" alt="Debugging" />
 <img src="https://img.shields.io/badge/Web%20Security-10b981?style=flat-square" alt="Web Security" />
 <img src="https://img.shields.io/badge/Web%20Vulnerability%20Assessment-10b981?style=flat-square" alt="Web Vulnerability Assessment" />
+
+</div>
+
+<br />
+
+## Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/output/github-contribution-grid-snake.svg" width="720" />
+</picture>
+
+<sub>powered by <a href="https://github.com/Platane/snk">Platane/snk</a></sub>
 
 </div>
 
