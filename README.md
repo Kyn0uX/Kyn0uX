@@ -1,1 +1,118 @@
-# kynoux
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:10b981,100:0d9488&section=header&text=&fontSize=0" alt="" width="100%" />
+
+# Hi 👋 I'm Kyle
+
+<a href="https://github.com/Kyn0uX">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Nuxt+%C2%B7+Laravel+%C2%B7+Node.js;Build%2C+test%2C+ship" alt="Full-Stack Developer · Nuxt · Laravel · Node.js · Build, test, ship" />
+</a>
+
+<br /><br />
+
+<img src="https://img.shields.io/badge/status-open%20for%20work%20%26%20collabs-10b981?style=for-the-badge&labelColor=0d1117" alt="Status: open for work and collabs" />
+<img src="https://img.shields.io/badge/focus-full--stack%20web-64748b?style=for-the-badge&labelColor=0d1117" alt="Focus: full-stack web" />
+
+<br /><br />
+
+<a href="https://devkyleofficial.github.io/Kyle-Portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-projects%2C%20stack%20%26%20contact-10b981?style=for-the-badge&labelColor=0d1117&logo=firefoxbrowser&logoColor=white" alt="View my portfolio" />
+</a>
+
+<br />
+
+<sub>Aspiring Full-Stack Developer · QA &amp; Testing · UI/UX &amp; Creative Tools — see portfolio ↑</sub>
+
+</div>
+
+<br />
+
+<div align="center">
+
+### `// stack.log /`
+
+`JavaScript` · `Nuxt` · `Laravel` · `Tailwind CSS` · `Node.js` · `React` · `PostgreSQL`
+
+<br />
+
+</div>
+
+<br />
+
+## GitHub Stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Kyn0uX&show_icons=true&hide_border=false&bg_color=0d1117&border_color=2d6a4f&border_radius=14&title_color=34d399&icon_color=34d399&text_color=e2e8f0&ring_color=10b981&card_width=520" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Kyn0uX&show_icons=true&hide_border=false&bg_color=ffffff&border_color=d1d5db&border_radius=14&title_color=047857&icon_color=059669&text_color=1f2937&ring_color=059669&card_width=520" />
+  <img alt="Kyle's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Kyn0uX&show_icons=true&hide_border=false&bg_color=0d1117&border_color=2d6a4f&border_radius=14&title_color=34d399&icon_color=34d399&text_color=e2e8f0&ring_color=10b981&card_width=520" width="520" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Kyn0uX&background=0d1117&border=2d6a4f&border_radius=14&stroke=1e293b&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=34d399&sideLabels=e2e8f0&dates=8b949e&cache_seconds=86400" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Kyn0uX&background=ffffff&border=d1d5db&border_radius=14&stroke=e5e7eb&ring=059669&fire=059669&currStreakNum=111827&sideNums=111827&currStreakLabel=047857&sideLabels=374151&dates=6b7280&cache_seconds=86400" />
+  <img alt="Kyle's GitHub streak" src="https://streak-stats.demolab.com/?user=Kyn0uX&background=0d1117&border=2d6a4f&border_radius=14&stroke=1e293b&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=34d399&sideLabels=e2e8f0&dates=8b949e&cache_seconds=86400" width="520" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Kyn0uX&langs_count=6&layout=compact&bg_color=0d1117&border_color=2d6a4f&border_radius=14&title_color=34d399&text_color=e2e8f0&card_width=520" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Kyn0uX&langs_count=6&layout=compact&bg_color=ffffff&border_color=d1d5db&border_radius=14&title_color=047857&text_color=1f2937&card_width=520" />
+  <img alt="Kyle's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kyn0uX&langs_count=6&layout=compact&bg_color=0d1117&border_color=2d6a4f&border_radius=14&title_color=34d399&text_color=e2e8f0&card_width=520" width="520" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Kyn0uX&bg_color=0d1117&color=e2e8f0&line=34d399&point=10b981&area=true&area_color=34d399&hide_border=true&height=180" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Kyn0uX&bg_color=ffffff&color=1f2937&line=059669&point=047857&area=true&area_color=10b981&hide_border=true&height=180" />
+  <img alt="Kyle's contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Kyn0uX&bg_color=0d1117&color=e2e8f0&line=34d399&point=10b981&area=true&area_color=34d399&hide_border=true&height=180" width="720" />
+</picture>
+
+</div>
+
+<br />
+
+## Toolkit
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cjava%2Chtml%2Ccss%2Cphp%2Cpy%2Ccpp%2Ccs%2Cnuxt%2Cvue%2Creact%2Claravel%2Cbootstrap%2Ctailwind%2Cmysql%2Cpostgres%2Cgit%2Cgithub%2Cvscode%2Cnodejs%2Cfigma%2Cps%2Cpr%2Cae%2Clr&theme=dark&perline=13" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cjava%2Chtml%2Ccss%2Cphp%2Cpy%2Ccpp%2Ccs%2Cnuxt%2Cvue%2Creact%2Claravel%2Cbootstrap%2Ctailwind%2Cmysql%2Cpostgres%2Cgit%2Cgithub%2Cvscode%2Cnodejs%2Cfigma%2Cps%2Cpr%2Cae%2Clr&theme=light&perline=13" />
+  <img alt="JavaScript, TypeScript, Java, HTML, CSS, PHP, Python, C++, C#, Nuxt, Vue, React, Laravel, Bootstrap, Tailwind CSS, MySQL, PostgreSQL, Git, GitHub, VS Code, Node.js, Figma, Photoshop, Premiere Pro, After Effects, Lightroom" src="https://skillicons.dev/icons?i=js,ts,java,html,css,php,py,cpp,cs,nuxt,vue,react,laravel,bootstrap,tailwind,mysql,postgres,git,github,vscode,nodejs,figma,ps,pr,ae,lr&theme=dark&perline=13" />
+</picture>
+
+<br />
+
+<img src="https://img.shields.io/badge/Assembly-64748b?style=flat-square" alt="Assembly" />
+<img src="https://img.shields.io/badge/Quality%20Assurance-10b981?style=flat-square" alt="Quality Assurance" />
+<img src="https://img.shields.io/badge/Debugging-10b981?style=flat-square" alt="Debugging" />
+<img src="https://img.shields.io/badge/Web%20Security-10b981?style=flat-square" alt="Web Security" />
+<img src="https://img.shields.io/badge/Web%20Vulnerability%20Assessment-10b981?style=flat-square" alt="Web Vulnerability Assessment" />
+
+</div>
+
+<br />
+
+## Connect
+
+<div align="center">
+
+<a href="https://github.com/Kyn0uX"><img src="https://img.shields.io/badge/GitHub-Kyn0uX-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/kylejoshuanoelalvaro/"><img src="https://img.shields.io/badge/LinkedIn-Kyle%20Alvaro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:kydev1323@gmail.com"><img src="https://img.shields.io/badge/Email-kydev1323%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br /><br />
+
+`$ echo "thanks for stopping by — let's build something."`
+
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:10b981,100:0d9488&section=footer&text=&fontSize=0" alt="" width="100%" />
+
+</div>
