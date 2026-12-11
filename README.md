@@ -15,7 +15,7 @@
 
 <br /><br />
 
-<a href="https://devkyleofficial.github.io/Kyle-Portfolio/">
+<a href="https://kyn0ux.github.io/Portfolio/">
   <img src="https://img.shields.io/badge/Portfolio-projects%2C%20stack%20%26%20contact-10b981?style=for-the-badge&labelColor=0d1117&logo=firefoxbrowser&logoColor=white" alt="View my portfolio" />
 </a>
 
