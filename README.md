@@ -10,7 +10,6 @@
 
 <br />
 
-
 <img src="https://img.shields.io/badge/status-open%20for%20work%20%26%20collabs-10b981?style=for-the-badge&labelColor=0d1117" alt="Status: open for work and collabs" />
 <img src="https://img.shields.io/badge/focus-full--stack%20web-64748b?style=for-the-badge&labelColor=0d1117" alt="Focus: full-stack web" />
 
@@ -22,7 +21,7 @@
 
 <br />
 
-<sub> Full-Stack Developer · QA &amp; Testing · UI/UX &amp; Creative Tools — see portfolio ↑</sub>
+<sub>Full-Stack Developer · QA &amp; Testing · UI/UX &amp; Creative Tools — see portfolio ↑</sub>
 
 </div>
 
@@ -34,12 +33,18 @@
 
 `JavaScript` · `Nuxt` · `Laravel` · `Tailwind CSS` · `Node.js` · `React` · `PostgreSQL`
 
-### '// Contact.log/'
-<div align="center">
+<br />
+
+### `// contact.log /`
 
 <a href="https://github.com/Kyn0uX"><img src="https://img.shields.io/badge/GitHub-Kyn0uX-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/kylejoshuanoelalvaro/"><img src="https://img.shields.io/badge/LinkedIn-Kyle%20Alvaro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:kydev1323@gmail.com"><img src="https://img.shields.io/badge/Email-kydev1323%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a><br />
+<a href="mailto:kydev1323@gmail.com"><img src="https://img.shields.io/badge/Email-kydev1323%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
+
+<br />
+
 ## Toolkit
 
 <div align="center">
@@ -60,11 +65,6 @@
 
 </div>
 
-
-<br />
-
-</div>
-
 <br />
 
 ## GitHub Stats
@@ -77,19 +77,27 @@
   <img alt="Kyle's GitHub streak" src="https://streak-stats.demolab.com/?user=Kyn0uX&background=0d1117&border=2d6a4f&border_radius=14&stroke=1e293b&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=34d399&sideLabels=e2e8f0&dates=8b949e&cache_seconds=86400" width="520" />
 </picture>
 
-
-<h3 align="center">BADGE</h3>
-<a href="https://www.credly.com/badges/e4717f38-f8ca-4495-bba8-5269bfa498d1" target="_blank">
-  <img src="https://images.credly.com/size/110x110/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="110" alt="Introduction to Cybersecurity Badge">
-</a>
-<a href="https://www.credly.com/badges/76e380e0-7f61-4dd3-a709-c4e8b01300d6" target="_blank">
-  <img src="https://images.credly.com/size/110x110/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/EndpointSecurity.png" width="110" alt="Endpoint Security Badge">
-</a>
-<a href="https://www.credly.com/badges/4df1bb67-aff0-47c7-8d83-6544141bd3f9" target="_blank">
-  <img src="https://images.credly.com/size/110x110/images/b93bf373-3da6-4ada-9879-a0c39d6a11f8/image.png" width="110" alt="JavaScript Badge">
+</div>
 
 <br />
+
+## Badges
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/e4717f38-f8ca-4495-bba8-5269bfa498d1">
+  <img src="https://images.credly.com/size/110x110/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="110" alt="Introduction to Cybersecurity Badge" />
+</a>
+<a href="https://www.credly.com/badges/76e380e0-7f61-4dd3-a709-c4e8b01300d6">
+  <img src="https://images.credly.com/size/110x110/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/EndpointSecurity.png" width="110" alt="Endpoint Security Badge" />
+</a>
+<a href="https://www.credly.com/badges/4df1bb67-aff0-47c7-8d83-6544141bd3f9">
+  <img src="https://images.credly.com/size/110x110/images/b93bf373-3da6-4ada-9879-a0c39d6a11f8/image.png" width="110" alt="JavaScript Badge" />
+</a>
+
 </div>
+
+<br />
 
 ## Contribution Snake
 
@@ -103,10 +111,7 @@
 
 <sub>powered by <a href="https://github.com/Platane/snk">Platane/snk</a></sub>
 
-</div>
 <br /><br />
-
-<br />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:10b981,100:0d9488&section=footer&text=&fontSize=0" alt="" width="100%" />
 
