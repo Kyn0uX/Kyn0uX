@@ -9,11 +9,7 @@
 </a>
 
 <br />
-<div align="center">
 
-<a href="https://github.com/Kyn0uX"><img src="https://img.shields.io/badge/GitHub-Kyn0uX-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/kylejoshuanoelalvaro/"><img src="https://img.shields.io/badge/LinkedIn-Kyle%20Alvaro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:kydev1323@gmail.com"><img src="https://img.shields.io/badge/Email-kydev1323%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a><br />
 
 <img src="https://img.shields.io/badge/status-open%20for%20work%20%26%20collabs-10b981?style=for-the-badge&labelColor=0d1117" alt="Status: open for work and collabs" />
 <img src="https://img.shields.io/badge/focus-full--stack%20web-64748b?style=for-the-badge&labelColor=0d1117" alt="Focus: full-stack web" />
@@ -26,7 +22,7 @@
 
 <br />
 
-<sub>Aspiring Full-Stack Developer · QA &amp; Testing · UI/UX &amp; Creative Tools — see portfolio ↑</sub>
+<sub> Full-Stack Developer · QA &amp; Testing · UI/UX &amp; Creative Tools — see portfolio ↑</sub>
 
 </div>
 
@@ -37,6 +33,13 @@
 ### `// stack.log /`
 
 `JavaScript` · `Nuxt` · `Laravel` · `Tailwind CSS` · `Node.js` · `React` · `PostgreSQL`
+
+### '// Contact.log/'
+<div align="center">
+
+<a href="https://github.com/Kyn0uX"><img src="https://img.shields.io/badge/GitHub-Kyn0uX-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/kylejoshuanoelalvaro/"><img src="https://img.shields.io/badge/LinkedIn-Kyle%20Alvaro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:kydev1323@gmail.com"><img src="https://img.shields.io/badge/Email-kydev1323%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a><br />
 ## Toolkit
 
 <div align="center">
